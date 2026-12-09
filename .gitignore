@@ -3,6 +3,10 @@
 Thumbs.db
 .idea/
 .vscode/
+
+# Local agent instructions
+AGENTS.md
+
 # Local settings and credentials
 .env
 .env.*
